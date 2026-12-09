@@ -1,0 +1,75 @@
+{
+	"root_files": [
+		".editorconfig",
+		".env.example",
+		".gitattributes",
+		".gitignore",
+		".jscpd.json",
+		".vercelignore",
+		"AGENTS.md",
+		"CLAUDE.md",
+		"CONTRIBUTING.md",
+		"Cargo.lock",
+		"Cargo.toml",
+		"LICENSE",
+		"Makefile",
+		"README.md",
+		"ROADMAP.md",
+		"STATUS.md",
+		"bun.lock",
+		"go.mod",
+		"go.sum",
+		"intent.md",
+		"kevin",
+		"kevin.cmd",
+		"package-lock.json",
+		"package.json",
+		"pnpm-lock.yaml",
+		"pnpm-workspace.yaml",
+		"pyproject.toml",
+		"requirements-demo.txt",
+		"requirements-live.txt",
+		"requirements-voice.txt",
+		"requirements.txt",
+		"tsconfig.json",
+		"uv.lock",
+		"vercel.json",
+		"yarn.lock"
+	],
+	"root_directories": [
+		".agents",
+		".claude",
+		".githooks",
+		".github",
+		"assets",
+		"demos",
+		"docs",
+		"scripts",
+		"src",
+		"tests",
+		"vendor"
+	],
+	"owned_directories": {},
+	"test_paths": [
+		"tests/.+",
+		"src/.+"
+	],
+	"code_paths": [
+		"src/.+",
+		"tests/.+",
+		"scripts/.+",
+		"vendor/.+",
+		"docs/.+"
+	],
+	"markdown_paths": [
+		"(docs|\\.github)/.+\\.md",
+		".+/(README|AGENTS)\\.md",
+		"vendor/.+\\.md",
+		"\\.(agents|claude)/.+\\.md",
+		"\\.github/.+\\.md",
+		"docs/.+\\.md"
+	],
+	"mdx_paths": [
+		"docs/.+\\.mdx"
+	]
+}
