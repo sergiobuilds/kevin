@@ -38,3 +38,5 @@ jobs:
       - run: pip install pytest
       - run: pip install -r requirements.txt
       - run: python -m pytest
+        env:
+          PYTHONPATH: src
